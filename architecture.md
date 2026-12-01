@@ -8,9 +8,9 @@ Birds-eye view of the system.
 
 ![Context Diagram](diagrams/c4_context.png)
 
-- inkloop and sync are decoupled, so that replacing syncthing with any other sync layer will not affect inkloop.
-- because inkloop only sees the folder, it is testable without the second device, as an annotated pdf can be simulated.
-- inkloop relies on syncthing, LLMs, sources, and the tablets PDF app, but it doesnt control them.
+- inkelect and sync are decoupled, so that replacing syncthing with any other sync layer will not affect inkelect.
+- because inkelect only sees the folder, it is testable without the second device, as an annotated pdf can be simulated.
+- inkelect relies on syncthing, LLMs, sources, and the tablets PDF app, but it doesnt control them.
 
 Key ideas that underpin the system design are:
 
@@ -23,3 +23,7 @@ Key ideas that underpin the system design are:
 Zooms one level into the context diagram, to show the separate things that run or store data.
 
 ![Container Diagram](diagrams/c4_container.png)
+
+## Component Diagram
+
+The component diagram is
